@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast App</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="container">
+    <h1>🌦 Weather Forecast App</h1>
+    <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Enter city name">
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="loading" class="hidden">Loading...</div>
+
+    <div id="weatherInfo" class="fade-in">
+        <h2 id="cityName"></h2>
+        <canvas id="tempChart"></canvas>
+        <p class="note">
+            Data shown is a <b>forecast</b> for the next 12 time slots (3-hour intervals)
+        </p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
